@@ -1,0 +1,17 @@
+# === CONFIG OTIMIZADO PARA ECONOMIA DE ENERGIA ===
+
+# Desativa HDMI completamente
+hdmi_force_hotplug=0        # Não força saída HDMI se não estiver conectada
+hdmi_blanking=2             # Desliga sinal HDMI (economia de energia)
+
+# Desativa vídeo composto (analógico)
+enable_tvout=0
+
+# Desativa Wi-Fi, Bluetooth, Usb se não estiver usando
+#dtoverlay=disable-wifi
+dtoverlay=disable-bt
+dtoverlay=disable-usb
+
+# Desativa LEDs
+dtparam=act_led_trigger=none
+dtparam=act_led_activelow=on
