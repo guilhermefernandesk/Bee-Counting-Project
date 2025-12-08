@@ -3,11 +3,15 @@
 Este projeto, desenvolvido no âmbito da UNIFEI, utiliza uma Raspberry Pi para monitorar a entrada de uma colmeia, realizando a contagem de abelhas por meio de um modelo de inteligência artificial (YOLO). Além da contagem, o sistema coleta dados de temperatura e umidade do ambiente, armazenando tudo em um banco de dados para análise posterior.
 
 ## Apresentações
-**99 - Machine Learning na Borda: Contagem Inteligente de Abelhas com YOLOv8 e Raspberry Pi** 
-https://www.youtube.com/watch?v=ymvaTNfxksY&list=PLgs6Y9lVUmUR-PaCcQ38MWHVgOACVQBy2&index=100
 
-**IESTI05 - Edge AI Machine Learning System Engineering - Embedded Linux Implementation**
-https://youtu.be/fZSM5RJUt9o?t=1
+**Slides da apresentação (Canva)**
+[Slides da apresentação (Canva)](https://www.canva.com/design/DAGoaBbKqho/am5u-Ah9rUZkbo8v-qg0ig/view?utm_content=DAGoaBbKqho&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha05e22fc44)
+
+**99 - Machine Learning na Borda: Contagem Inteligente de Abelhas com YOLOv8 e Raspberry Pi (YouTube)**
+[99 - Machine Learning na Borda: Contagem Inteligente de Abelhas com YOLOv8 e Raspberry Pi](https://www.youtube.com/watch?v=ymvaTNfxksY&list=PLgs6Y9lVUmUR-PaCcQ38MWHVgOACVQBy2&index=100)
+
+**IESTI05 - Edge AI Machine Learning System Engineering - Embedded Linux Implementation (YouTube)**
+[IESTI05 - Edge AI Machine Learning System Engineering - Embedded Linux Implementation](https://youtu.be/fZSM5RJUt9o?t=1)
 
 ## Funcionalidades
 
